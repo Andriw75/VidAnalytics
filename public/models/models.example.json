@@ -1,0 +1,15 @@
+[
+  {
+    "file": "yolo26n.tflite",
+    "label": "YOLO 26n · detección",
+    "task": "detect",
+    "head": "detect",
+    "stride": 32,
+    "imageSize": [640, 640],
+    "channels": 3,
+    "batch": 1,
+    "classCount": 80,
+    "input": { "name": "images", "shape": [1, 640, 640, 3], "dtype": "float32" },
+    "outputs": []
+  }
+]
